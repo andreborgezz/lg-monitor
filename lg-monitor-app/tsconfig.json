@@ -11,14 +11,8 @@
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "types": ["node", "vite/client"]
+    "types": ["vite/client"]
   },
-  "include": [
-    "api/**/*.ts",
-    "lg-monitor-core/**/*.ts",
-    "lg-monitor-app/src/**/*.ts",
-    "lg-monitor-app/src/**/*.tsx",
-    "lg-monitor-app/vite.config.ts"
-  ],
-  "exclude": ["node_modules", "lg-monitor-app/dist"]
+  "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts"],
+  "exclude": ["../node_modules", "dist"]
 }

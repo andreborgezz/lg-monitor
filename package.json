@@ -10,7 +10,7 @@
     "build": "vite build --config lg-monitor-app/vite.config.ts",
     "preview": "vite preview --config lg-monitor-app/vite.config.ts",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit -p lg-monitor-core/tsconfig.json && tsc --noEmit -p lg-monitor-app/tsconfig.json"
   },
   "repository": {
     "type": "git",
