@@ -130,12 +130,12 @@ export function KpiCards({ data }: KpiCardsProps) {
             </p>
           </article>
 
-          <article className="card-surface kpi-secondary kpi-secondary--graphite">
+          <article className="card-surface kpi-secondary">
             <div className="kpi-secondary__top">
               <h3 className="kpi-secondary__label">Total acumulado</h3>
               <Wallet size={16} className="kpi-secondary__icon kpi-secondary__icon--amber" aria-hidden="true" />
             </div>
-            <p className="kpi-secondary__value kpi-secondary__value--amber mono-num">
+            <p className="kpi-secondary__value mono-num">
               {formatBRL(data.valores.totalAcumulado)}
             </p>
           </article>
