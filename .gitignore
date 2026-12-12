@@ -1,0 +1,16 @@
+# Ambiente
+.env
+.env*.local
+
+# Dependências e build
+node_modules/
+.next/
+out/
+dist/
+next-env.d.ts
+tsconfig.tsbuildinfo
+.vercel
+
+# Documentação interna de agentes e artefatos de validação
+.agents/
+validation-screenshots*/
