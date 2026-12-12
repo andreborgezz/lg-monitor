@@ -1,4 +1,4 @@
-import { Activity, LogOut, RefreshCw } from "lucide-react";
+import { LogOut, RefreshCw } from "lucide-react";
 import { formatDateTimePtBR } from "../../utils/formatters";
 import "./Header.css";
 
@@ -27,8 +27,14 @@ export function Header({
     <header className="monitor-header">
       <div className="monitor-header__inner">
         <div className="monitor-header__brand">
-          <div className="monitor-header__icon" aria-hidden="true">
-            <Activity size={20} />
+          <div className="monitor-header__icon">
+            <img
+              src="/lg-icon.png"
+              alt="LG Manutenção Industrial"
+              width={28}
+              height={28}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <div>
             <div className="monitor-header__title-row">

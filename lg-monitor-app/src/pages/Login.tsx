@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { useNavigate } from "react-router-dom";
-import { Activity, Eye, EyeOff, Lock, ShieldCheck } from "lucide-react";
+import { Eye, EyeOff, Lock, ShieldCheck } from "lucide-react";
 import { useAuth } from "../contexts/AuthContext";
 import { ApiError } from "../services/api";
 import "./Login.css";
@@ -40,8 +40,14 @@ export function Login() {
     <main className="login-page">
       <div className="login-card">
         <div className="login-card__brand">
-          <div className="login-card__icon" aria-hidden="true">
-            <Activity size={22} />
+          <div className="login-card__icon">
+            <img
+              src="/lg-icon.png"
+              alt="LG Manutenção Industrial"
+              width={32}
+              height={32}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <div>
             <p className="login-card__eyebrow mono-num">LG-ADM // TELEMETRIA</p>
