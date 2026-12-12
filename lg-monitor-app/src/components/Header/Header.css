@@ -1,0 +1,154 @@
+.monitor-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: var(--bg-graphite);
+  color: var(--text-on-dark);
+  border-bottom: 3px solid var(--accent-amber);
+}
+
+.monitor-header__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+@media (min-width: 900px) {
+  .monitor-header__inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+  }
+}
+
+.monitor-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.monitor-header__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(238, 156, 0, 0.14);
+  border: 1px solid rgba(238, 156, 0, 0.4);
+  color: var(--accent-amber);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.monitor-header__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.monitor-header__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+
+.monitor-header__tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: var(--accent-amber);
+  color: var(--bg-graphite);
+}
+
+.monitor-header__meta {
+  margin-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.monitor-header__updated strong {
+  color: #f3f4f6;
+  font-weight: 500;
+}
+
+.monitor-header__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.status-pill__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+}
+
+.status-pill--online {
+  color: #34d399;
+}
+
+.status-pill--online .status-pill__dot {
+  background-color: #10b981;
+}
+
+.status-pill--sync {
+  color: var(--accent-amber);
+}
+
+.status-pill--sync .status-pill__dot {
+  background-color: var(--accent-amber);
+  animation: pulseDot 1.2s ease-in-out infinite;
+}
+
+.status-pill--error {
+  color: #fca5a5;
+}
+
+.status-pill--error .status-pill__dot {
+  background-color: #ef4444;
+}
+
+.spin-icon {
+  animation: spinIcon 0.9s linear infinite;
+}
+
+@keyframes spinIcon {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseDot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}

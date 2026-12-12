@@ -1,0 +1,106 @@
+.status-dist {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.status-dist__bar {
+  height: 12px;
+  width: 100%;
+  border-radius: 999px;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  display: flex;
+}
+
+.status-dist__empty-bar {
+  width: 100%;
+  height: 100%;
+  background-color: var(--border-light);
+}
+
+.status-dist__segment {
+  height: 100%;
+}
+
+.status-dist__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 520px) {
+  .status-dist__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.status-dist__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-card-muted);
+}
+
+.status-dist__left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dist__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.status-dist__code {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+}
+
+.status-dist__name {
+  margin: 2px 0 0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.status-dist__right {
+  text-align: right;
+}
+
+.status-dist__count {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.status-dist__pct {
+  margin: 2px 0 0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.status-aberto {
+  background-color: var(--accent-amber);
+}
+
+.status-aprovado {
+  background-color: var(--status-success);
+}
+
+.status-entregue {
+  background-color: var(--bg-graphite);
+}
+
+.status-recusado {
+  background-color: var(--status-danger);
+}

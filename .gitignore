@@ -4,6 +4,7 @@
 
 # Dependências e build
 node_modules/
+lg-monitor-app/dist/
 .next/
 out/
 dist/
