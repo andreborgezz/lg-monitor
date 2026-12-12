@@ -5,10 +5,54 @@
 .dashboard-main {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 24px 20px 40px;
+  padding: 16px 14px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .dashboard-main {
+    padding: 24px 20px 40px;
+    gap: 20px;
+  }
+}
+
+.dashboard-refresh-bar {
+  height: 3px;
+  width: 100%;
+  border-radius: 999px;
+  background-color: var(--border-light);
+  overflow: hidden;
+}
+
+.dashboard-refresh-bar__fill {
+  height: 100%;
+  width: 40%;
+  border-radius: 999px;
+  background-color: var(--accent-amber);
+  animation: refreshSlide 1s ease-in-out infinite;
+}
+
+@keyframes refreshSlide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+.dashboard-content {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  transition: opacity 0.2s ease;
+}
+
+.dashboard-content--refreshing {
+  opacity: 0.65;
+  pointer-events: none;
 }
 
 @media (min-width: 900px) {

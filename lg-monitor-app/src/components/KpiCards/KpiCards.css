@@ -104,14 +104,14 @@
   padding: 16px 20px;
 }
 
-.kpi-secondary--graphite {
+.card-surface.kpi-secondary--graphite {
   background-color: var(--bg-graphite);
-  border-color: var(--bg-graphite);
+  border-color: #262b36;
   color: #ffffff;
 }
 
-.kpi-secondary--graphite .kpi-secondary__label {
-  color: #cbd5e1;
+.card-surface.kpi-secondary--graphite .kpi-secondary__label {
+  color: #e2e8f0;
 }
 
 .kpi-secondary__top {

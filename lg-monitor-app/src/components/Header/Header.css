@@ -86,10 +86,19 @@
 }
 
 .monitor-header__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 10px;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .monitor-header__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: auto;
+  }
 }
 
 .status-pill {

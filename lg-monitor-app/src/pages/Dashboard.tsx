@@ -101,6 +101,17 @@ export function Dashboard() {
       />
 
       <main className="dashboard-main">
+        {isRefreshing && (
+          <div
+            className="dashboard-refresh-bar"
+            role="status"
+            aria-live="polite"
+            aria-label="Atualizando indicadores"
+          >
+            <div className="dashboard-refresh-bar__fill" />
+          </div>
+        )}
+
         {errorMessage && (
           <div role="alert" className="dashboard-alert">
             <div className="dashboard-alert__content">
@@ -124,7 +135,7 @@ export function Dashboard() {
         {isInitialLoading ? (
           <DashboardSkeleton />
         ) : data ? (
-          <>
+          <div className={isRefreshing ? "dashboard-content dashboard-content--refreshing" : "dashboard-content"}>
             <KpiCards data={data} />
 
             <section aria-labelledby="secao-graficos" className="dashboard-charts-grid">
@@ -195,7 +206,7 @@ export function Dashboard() {
                 <RecentEvents eventos={data.ultimosEventos ?? []} />
               </div>
             </section>
-          </>
+          </div>
         ) : (
           !errorMessage && (
             <div className="card-surface dashboard-empty">
